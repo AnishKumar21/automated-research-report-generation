@@ -7,6 +7,12 @@ wheels/
 *.egg-info
 notebook/
 .env
-
-# Virtual environments
-.venv
+cat > .gitignore <<'EOF'
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+logs/
+**/logs/
+.ipynb_checkpoints/
+EOF

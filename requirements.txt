@@ -7,3 +7,7 @@ langchain-groq
 tavily-python
 wikipedia
 ipykernel
+structlog>=25.4.0,<26.0.0
+python-docx
+reportlab
+-e .
