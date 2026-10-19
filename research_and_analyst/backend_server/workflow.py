@@ -36,7 +36,7 @@ from research_and_analyst.backend_server.models import (
     SearchQuery,
 )
 from research_and_analyst.utils.model_loader import ModelLoader
-from research_and_analyst.prompt_lib.prompts import *
+from research_and_analyst.prompt_lib.prompt_locator import *
 
 
 # ============================================================

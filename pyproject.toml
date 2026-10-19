@@ -21,6 +21,8 @@ dependencies = [
     "wikipedia>=1.4.0",
     "python-docx",
     "reportlab",
+    "python-multipart>=0.0.32",
+    "bcrypt==4.0.1",
 ]
 
 authors = [{ name = "Anish Kumar" }]
