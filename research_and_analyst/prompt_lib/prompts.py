@@ -6,21 +6,20 @@
 CREATE_ANALYSTS_PROMPT = """You are tasked with creating a set of AI analyst personas. Follow these instructions carefully:
 
 1. First, review the research topic:
+
 {topic}
 
-2. Examine the analysts available from earlier conversations.{analysts}.
-Modify them if needed.
+2. Examine any editorial feedback that has been provided to guide the creation of the analysts:
 
-3. Examine any editorial feedback that has been optionally provided to guide creation of the analysts: 
 {human_analyst_feedback}
 
-4. Determine the most interesting themes based upon documents and / or feedback above.
+3. Determine the most interesting and relevant themes based on the research topic and the feedback.
 
-5. Pick the top {max_analysts} themes.
+4. Pick the top {max_analysts} themes.
 
-6. Assign one analyst to each theme.
+5. Assign one analyst to each theme.
 
-Provide output in this format strictly : {format_instructions}"""
+"""
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # Prompt for Analyst to Ask Questions
